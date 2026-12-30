@@ -30,4 +30,4 @@ For deforestation, shuffling blocks gives p = 0.032 with village trends and 0.43
 
 **Figure 6.** The note says standard errors are bootstrapped by block. The code calls `PanelEstimate` with the pixel as the unit, and that function [resamples units](https://github.com/insongkim/PanelMatch/blob/master/R/PanelEstimate.R). The published intervals therefore treat neighboring pixels as independent. I have not recomputed them.
 
-Run `Rscript scripts/03_inference.R` and `Rscript scripts/04_placebos.R`. Results are in `tabs/03_*.csv`, `tabs/04_placebos.csv` and `tabs/02_events.csv`.
+Run `Rscript scripts/03_inference.R` and `Rscript scripts/04_placebos.R`. Results are in `tabs/03_*.csv` and `tabs/04_placebos.csv`. The Figure 5 estimates are in `tabs/02_events.csv`, added with the state-by-state results.
