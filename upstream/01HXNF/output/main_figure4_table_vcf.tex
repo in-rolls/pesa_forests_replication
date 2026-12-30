@@ -1,0 +1,34 @@
+
+\begin{table}[htbp]
+   \caption{\label{tab:figure4_regs} Treatment Effects on Annual Deforestation as a Function of Ex-Ante Forest Cover Cutoffs}
+   \centering
+   \begin{tabular}{lcccccccccc}
+      \tabularnewline \midrule \midrule
+       & \multicolumn{10}{c}{Forest cover index}\\
+                               & (1)           & (2)           & (3)           & (4)           & (5)           & (6)           & (7)           & (8)           & (9)           & (10)\\  
+      \midrule 
+      PESA $\times$ Scheduled  & 0.2963        & 0.2520        & 0.2950        & 0.3040        & 0.3296        & 0.3866        & 0.4402        & 0.6582        & 0.7570        & 1.402\\   
+                               & (0.0948)      & (0.0888)      & (0.0895)      & (0.1013)      & (0.1043)      & (0.1144)      & (0.1266)      & (0.1546)      & (0.1874)      & (0.2862)\\   
+      \midrule \emph{Summary Statistics} &  &  &  &  &  &  &  &  &  & \\
+      Mean Pre-Y (Non-Sch)     & 4.702         & 5.074         & 5.571         & 6.288         & 7.372         & 8.468         & 9.634         & 12.25         & 16.85         & 24.41\\  
+      Mean Pre-Y (Sch )        & 9.502         & 9.891         & 9.900         & 10.65         & 10.90         & 12.30         & 13.38         & 15.51         & 17.80         & 24.72\\  
+      Dataset                  & VCF           & VCF           & VCF           & VCF           & VCF           & VCF           & VCF           & VCF           & VCF           & VCF\\  
+      Timespan                 & 1995-2017     & 1995-2017     & 1995-2017     & 1995-2017     & 1995-2017     & 1995-2017     & 1995-2017     & 1995-2017     & 1995-2017     & 1995-2017\\  
+      \midrule
+      \emph{Fixed-effects}\\
+      Pixel                    & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$\\   
+      State $\times$ Year      & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$\\   
+      \midrule \emph{Time Trends}\\
+      t (Pixel)                & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$\\   
+      \midrule
+      \emph{Fit statistics}\\
+      \# Pixel                 & 64,828        & 58,346        & 51,863        & 45,380        & 38,897        & 32,414        & 25,932        & 19,449        & 12,966        & 6,483\\  
+      \# State $\times$ Year   & 198           & 198           & 198           & 198           & 198           & 198           & 198           & 198           & 198           & 176\\  
+      Observations             & 1,426,216     & 1,283,594     & 1,140,972     & 998,350       & 855,728       & 713,106       & 570,484       & 427,863       & 285,242       & 142,621\\  
+      R$^2$                    & 0.93145       & 0.92942       & 0.92633       & 0.92310       & 0.91987       & 0.91721       & 0.91163       & 0.90274       & 0.88239       & 0.83388\\  
+      \midrule \midrule
+      \multicolumn{11}{l}{\emph{Clustered (Block) standard-errors in parentheses}}\\
+   \end{tabular}
+\end{table}
+
+

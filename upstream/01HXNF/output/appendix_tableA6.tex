@@ -1,0 +1,46 @@
+
+\begin{table}[htbp]
+   \caption{\label{tab:regs_mining} Regression estimates decomposed by distance to mines 
+   (ex-ante median cutoff)}
+   \centering
+   \begin{tabular}{lcccccc}
+      \tabularnewline \midrule \midrule
+       & \multicolumn{3}{c}{Forest cover index} & \multicolumn{3}{c}{Annual Deforestation in Hectares}\\
+                                     & (1)           & (2)           & (3)           & (4)           & (5)           & (6)\\  
+      \midrule 
+      Scheduled X PESA X 1st Tercile & 0.1951        & 0.1373        & 0.2471        & -0.0928       & -0.0250       & -0.0787\\   
+                                     & (0.0705)      & (0.0725)      & (0.1344)      & (0.0229)      & (0.0213)      & (0.0305)\\   
+      Scheduled X PESA X 2nd Tercile & 0.1318        & 0.1424        & 0.2814        & -0.1025       & -0.0261       & -0.0771\\   
+                                     & (0.0869)      & (0.0773)      & (0.1368)      & (0.0277)      & (0.0242)      & (0.0394)\\   
+      Scheduled X PESA X 3rd Tercile & -0.1256       & -0.0017       & 0.3734        & -0.0520       & 0.0185        & -0.0309\\   
+                                     & (0.1175)      & (0.0996)      & (0.1752)      & (0.0413)      & (0.0385)      & (0.0675)\\   
+      \midrule \emph{Summary Statistics} &  &  &  &  &  & \\
+      Mean Pre-Y (Non-Sch)           & 7.046         & 7.046         & 7.046         & 0.0800        & 0.0800        & 0.0800\\  
+      Mean Pre-Y (Sch )              & 10.76         & 10.76         & 10.76         & 0.1300        & 0.1300        & 0.1300\\  
+      Dataset                        & VCF           & VCF           & VCF           & GFC           & GFC           & GFC\\  
+      Timespan                       & 1995-2017     & 1995-2017     & 1995-2017     & 2001-2017     & 2001-2017     & 2001-2017\\  
+      \midrule
+      \emph{Fixed-effects}\\
+      Pixel                          & $\checkmark$  & $\checkmark$  & $\checkmark$  &               &               & \\  
+      Year                           & $\checkmark$  &               &               & $\checkmark$  &               & \\  
+      State $\times$ Year            &               & $\checkmark$  & $\checkmark$  &               & $\checkmark$  & $\checkmark$\\   
+      Village                        &               &               &               & $\checkmark$  & $\checkmark$  & $\checkmark$\\   
+      \midrule \emph{Time Trends}\\
+      t (Pixel)                      &               &               & $\checkmark$  &               &               & \\  
+      t (Village)                    &               &               &               &               &               & $\checkmark$\\   
+      \midrule
+      \emph{Fit statistics}\\
+      \# Pixel                       & 41,449        & 41,449        & 41,449        & --            & --            & --\\  
+      \# Year                        & 22            & --            & --            & 17            & --            & --\\  
+      \# State $\times$ Year         & --            & 198           & 198           & --            & 153           & 153\\  
+      \# Village                     & --            & --            & --            & 52,776        & 52,776        & 52,776\\  
+      \# Observations                & 911,878       & 911,878       & 911,878       & 897,192       & 897,192       & 897,192\\  
+      R$^2$                          & 0.90889       & 0.91435       & 0.92081       & 0.35933       & 0.36780       & 0.41881\\  
+      \midrule \midrule
+   \end{tabular}
+   
+   \par \raggedright 
+   \emph{Notes:} Standard errors are clustered at the block level and reported in parentheses.
+\end{table}
+
+

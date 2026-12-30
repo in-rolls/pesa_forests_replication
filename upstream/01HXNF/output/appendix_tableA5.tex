@@ -1,0 +1,40 @@
+
+\begin{table}[htbp]
+   \caption{\label{tab:regs_all_bystate} Regression estimates decomposed by 
+   state (analysis sample at ex-ante median cutoff)}
+   \centering
+   \begin{tabular}{lcccccc}
+      \tabularnewline \midrule \midrule
+       & \multicolumn{3}{c}{Forest cover index} & \multicolumn{3}{c}{Annual Deforestation in Hectares}\\
+                               & Full sample   & Jharkhand     & Others        & Full sample   & Jharkhand     & Others \\   
+                               & (1)           & (2)           & (3)           & (4)           & (5)           & (6)\\  
+      \midrule 
+      PESA $\times$ Scheduled  & 0.3624        & -0.0930       & 0.4122        & -0.0672       & -0.0816       & -0.0631\\   
+                               & (0.1136)      & (0.2088)      & (0.1239)      & (0.0328)      & (0.0217)      & (0.0418)\\   
+      \midrule \emph{Summary Statistics} &  &  &  &  &  & \\
+      Mean Pre-Y (Non-Sch)     & 8.809         & 8.588         & 8.826         & 0.0800        & 0.0500        & 0.0900\\  
+      Mean Pre-Y (Sch )        & 12.30         & 9.292         & 13.14         & 0.1300        & 0.1000        & 0.1700\\  
+      Dataset                  & VCF           & VCF           & VCF           & GFC           & GFC           & GFC\\  
+      Timespan                 & 1995-2017     & 1995-2017     & 1995-2017     & 2001-2017     & 2001-2017     & 2001-2017\\  
+      \midrule
+      \emph{Fixed-effects}\\
+      Pixel                    & $\checkmark$  & $\checkmark$  & $\checkmark$  &               &               & \\  
+      State $\times$ Year      & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$  & $\checkmark$\\   
+      Village                  &               &               &               & $\checkmark$  & $\checkmark$  & $\checkmark$\\   
+      \midrule \emph{Time Trends}\\
+      t (Pixel)                & $\checkmark$  & $\checkmark$  & $\checkmark$  &               &               & \\  
+      t (Village)              &               &               &               & $\checkmark$  & $\checkmark$  & $\checkmark$\\   
+      \midrule
+      \emph{Fit statistics}\\
+      \# Pixel                 & 30,843        & 1,876         & 28,967        & --            & --            & --\\  
+      \# State $\times$ Year   & 198           & 22            & 176           & 68            & 17            & 51\\  
+      \# Village               & --            & --            & --            & 31,601        & 5,015         & 26,586\\  
+      \# Observations          & 678,546       & 41,272        & 637,274       & 537,217       & 85,255        & 451,962\\  
+      R$^2$                    & 0.91565       & 0.88328       & 0.91684       & 0.42138       & 0.29522       & 0.42398\\  
+      \midrule \midrule
+                               &               &               &               &               &               &  \tabularnewline 
+      \\
+   \end{tabular}
+\end{table}
+
+

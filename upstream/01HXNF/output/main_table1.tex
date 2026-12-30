@@ -1,0 +1,42 @@
+
+\begin{table}[htbp]
+   \caption{\label{tab:regs_all_main} Deforestation and Forest cover index regression estimates (ex-ante median cutoff)}
+   \centering
+   \begin{tabular}{lcccccc}
+      \tabularnewline \midrule \midrule
+       & \multicolumn{3}{c}{Forest Cover Index} & \multicolumn{3}{c}{Annual Deforestation in Hectares}\\
+                               & (1)           & (2)           & (3)           & (4)           & (5)           & (6)\\  
+      \midrule 
+      PESA $\times$ Scheduled  & 0.1199        & 0.1499        & 0.3624        & -0.0882       & -0.0161       & -0.0672\\   
+                               & (0.0737)      & (0.0648)      & (0.1136)      & (0.0202)      & (0.0187)      & (0.0328)\\   
+      \midrule \emph{Summary Statistics} &  &  &  &  &  & \\
+      Mean Y (Non-Sch)         & 8.809         & 8.809         & 8.809         & 0.0800        & 0.0800        & 0.0800\\  
+      Mean Y (Sch )            & 12.30         & 12.30         & 12.30         & 0.1300        & 0.1300        & 0.1300\\  
+      Dataset                  & VCF           & VCF           & VCF           & GFC           & GFC           & GFC\\  
+      Timespan                 & 1995-2017     & 1995-2017     & 1995-2017     & 2001-2017     & 2001-2017     & 2001-2017\\  
+      \midrule
+      \emph{Fixed-effects}\\
+      Pixel                    & $\checkmark$  & $\checkmark$  & $\checkmark$  &               &               & \\  
+      Year                     & $\checkmark$  &               &               & $\checkmark$  &               & \\  
+      State $\times$ Year      &               & $\checkmark$  & $\checkmark$  &               & $\checkmark$  & $\checkmark$\\   
+      Village                  &               &               &               & $\checkmark$  & $\checkmark$  & $\checkmark$\\   
+      \midrule \emph{Time Trends}\\
+      t (Pixel)                &               &               & $\checkmark$  &               &               & \\  
+      t (Village)              &               &               &               &               &               & $\checkmark$\\   
+      \midrule
+      \emph{Fit statistics}\\
+      \# Pixel                 & 30,843        & 30,843        & 30,843        & --            & --            & --\\  
+      \# Year                  & 22            & --            & --            & 17            & --            & --\\  
+      \# State $\times$ Year   & --            & 198           & 198           & --            & 68            & 68\\  
+      \# Village               & --            & --            & --            & 52,776        & 31,601        & 31,601\\  
+      Standard-Errors & \multicolumn{6}{c}{Block} \\ 
+      \# Observations          & 678,546       & 678,546       & 678,546       & 897,192       & 537,217       & 537,217\\  
+      R$^2$                    & 0.90259       & 0.90870       & 0.91565       & 0.35932       & 0.26600       & 0.42138\\  
+      \midrule \midrule
+   \end{tabular}
+   
+   \par \raggedright 
+   \emph{Notes:} Standard errors are clustered at the block level and reported in parentheses.
+\end{table}
+
+

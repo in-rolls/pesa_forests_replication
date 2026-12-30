@@ -9,8 +9,10 @@ This repository reruns the published analysis and examines how far the evidence 
 | Path | Contents |
 |---|---|
 | `upstream/01HXNF/` | The authors' scripts, unmodified |
+| `upstream/01HXNF/output/` | The tables and figures in the authors' archive |
 | `refs/` | The article (CC BY 4.0) |
+| `R/data.R` | Loads the data and recovers block identifiers |
 | `notes/` | Audit plan and findings |
 | `data/raw/` | The authors' data, not committed |
 
-**Data.** Download the [Harvard Dataverse archive](https://doi.org/10.7910/DVN/01HXNF) (CC0) to `data/raw/`. `vcf_data_complete.csv` has MD5 `b3632597609ab2dd797c41740963ac8f`.
+**Data.** Download the [Harvard Dataverse archive](https://doi.org/10.7910/DVN/01HXNF) (CC0) to `data/raw/`. `vcf_data_complete.csv` has MD5 `b3632597609ab2dd797c41740963ac8f`. Sizes and checksums are in [data/README.md](data/README.md). `R/data.R` needs the R packages data.table and fixest. Run scripts from the repository root.
